@@ -29,3 +29,4 @@ The repository root is the project root. Build command: `pnpm build`. Publish/ou
 Vercel settings are included in `vercel.json`; Netlify settings are included in `netlify.toml`. Do not set the project root to `artifacts/mad-coffee`, because the pnpm workspace and frontend client package are at the repository root.
 
 To connect the frontend to an existing API during development, set `VITE_API_ENABLED=true` and `API_PROXY_TARGET` to that API's base URL. For production, configure the host to route `/api` requests to the API service.
+
